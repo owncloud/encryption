@@ -15,7 +15,7 @@
     "Recovery Key disabled" : "Återställningsnyckeln inaktiverad",
     "Recovery Key enabled" : "Återställningsnyckeln aktiverad",
     "Could not enable the recovery key, please try again or contact your administrator" : "Återställningsnyckeln kunde inte aktiveras, försök igen eller kontakta din administratör",
-    "Could not update the private key password." : "Kunde inte uppdatera lösenord för den privata nyckeln",
+    "Could not update the private key password." : "Det gick inte att uppdatera lösenordet för den privata nyckeln.",
     "The old password was not correct, please try again." : "Det gamla lösenordet var inte korrekt. Vänligen försök igen.",
     "The current log-in password was not correct, please try again." : "Det nuvarande inloggningslösenordet var inte korrekt. Vänligen försök igen.",
     "Private key password successfully updated." : "Den privata nyckelns lösenord uppdaterades.",
